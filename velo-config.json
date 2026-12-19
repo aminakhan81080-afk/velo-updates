@@ -1,0 +1,27 @@
+{
+  "maintenanceMode": false,
+  "maintenanceTitle": "Velo Maintenance",
+  "maintenanceMessage": "We're upgrading Velo right now. Back in a few minutes!",
+  "announcementEnabled": false,
+  "announcementTitle": "New Update Live",
+  "announcementMessage": "Live 2-way voice/video calls & 8x Turbo are live on Velo!",
+  "announcementButtonLabel": "See Updates",
+  "announcementUrl": "https://github.com/aminakhan81080-afk/velo-updates/releases",
+  "callsEnabled": true,
+  "rewardsEnabled": true,
+  "plusComboCostPts": 220,
+  "ultraComboCostPts": 500,
+  "voucher50CostPts": 1000,
+  "minVersionCode": 0,
+  "latestVersionCode": 0,
+  "latestVersionName": "1.0.0",
+  "releaseNotes": "Live WebRTC calling, faster Drive uploads & Admin VIP unlocked.",
+  "apkUrl": "",
+  "iceServers": [
+    {
+      "urls": "stun:stun.l.google.com:19302",
+      "username": "",
+      "credential": ""
+    }
+  ]
+}
